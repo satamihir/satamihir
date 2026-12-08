@@ -12,7 +12,7 @@
 
 ```console
 $ whoami
-mihir sata · full-stack developer · kitchener, ontario · four years in
+mihir sata · full-stack developer · kitchener, ontario · four years shipping production code
 
 $ cat principles.txt
 ▸ full-stack, in both directions
