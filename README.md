@@ -32,23 +32,25 @@ $ cat principles.txt
 $ git log --graph --oneline career
 
 * 2026 ─ now    <b>(HEAD -&gt; open-to-work)</b>  your team, maybe?
+│               └─ aws certified ai practitioner (aif-c01)
 │
-* 2024 ─ 2026   <b>LBMX</b> · software developer · london, on
-│               ├─ 9 payment workflows, angular front to .net back
-│               ├─ gemini over 1,000+ documents in a single pass
-│               └─ sql server sleuthing on live production issues
+* 2024 ─ 2026   <b>LBMX</b> · intermediate software developer · london, on
+│               ├─ gemini reads 10,000 invoices a month, manual entry down 74%
+│               ├─ payment apis safe to retry: nothing processed twice
+│               ├─ bulk rebate imports cut from 1.5 hours to 20 minutes
+│               └─ claude code + mcp wired into jira and git, throughput up 30%
 │
 * 2022 ─ 2023   <b>CONESTOGA COLLEGE</b> · pg cert, web development · gpa 3.5
 │
-* 2021          <b>STACKBY.COM</b> · frontend engineer
-│               ├─ 8+ modules in react, redux, typescript
+* 2021          <b>STACKBY.COM</b> · frontend developer
+│               ├─ 8+ modules in react, redux, typescript, graphql
 │               ├─ page loads 25–30% faster
-│               └─ shipped a private npm ui library, used platform-wide
+│               └─ storybook ui library, shipped as private npm packages
 │
-* 2020 ─ 2021   <b>NAROLA INFOTECH</b> · software engineer
-│               ├─ traffic simulator (vue + node)
-│               ├─ booking system + slot-conflict detection (django)
-│               └─ payment gateway modules (react + tailwind)
+* 2020 ─ 2021   <b>NAROLA SOLUTIONS</b> · software engineer
+│               ├─ booking system, 250+ bookings a month (java + vue)
+│               ├─ traffic simulator (next.js + node)
+│               └─ payment gateway modules (react + tailwind + mongodb)
 │
 * 2014 ─ 2018   (root)  <b>PARUL UNIVERSITY</b> · b.e. computer science · gpa 3.4
 </pre>
@@ -58,27 +60,32 @@ $ git log --graph --oneline career
 <br>
 
 **LBMX** · Intermediate Software Developer · `Feb 2024 — Jun 2026` · London, ON
-- Shipped full-stack features across **9 payment workflows** on an enterprise B2B payment platform:
-  `Make Payments` `Payment Batches` `Received Invoices` `Invoice Reconciliation` `Statement of Account` `Pay by Statement` `Mark as Paid` `Allocate Credit` `Print Payment Options`
-- Built the **Angular + TypeScript** frontend for those flows: complex UI state, form validation, and dense data tables for invoice, supplier and transaction views.
-- Extended **C#/.NET** service-layer logic across **5+ modules**: request handlers, validation rules and REST integrations powering core payment operations.
-- Integrated **Gemini LLM APIs** into TradeSync for AI-assisted bulk document processing, **1,000+ documents per run**.
-- Wrote and tuned **SQL Server** queries to trace data discrepancies and fix live production issues mid-feature.
+<sub>`C#/.NET` `Angular` `TypeScript` `SQL Server` `Gemini API` · B2B marketplace connecting 10,000+ suppliers and processing $70M+ in monthly transactions</sub>
+- Integrated **Gemini AI** into the TradeSync payments platform to extract invoice data automatically: **10,000 invoices a month**, manual data entry down **74%**. Also updated the SQL logic that sets invoice payment dates.
+- Built **C#/.NET services and Angular dashboards** that let buying groups and suppliers manage billing, rebates, settlements and payouts, automating payment calculations the finance team used to do by hand.
+- Made payment APIs **safe to retry**, so bank payments and credit memos are never processed twice. Cut bulk rebate import time from **1.5 hours to 20 minutes** and sped up financial reports by tuning SQL Server queries and indexes.
+- Introduced **Claude Code and GitHub Copilot**, connected via **MCP** to Jira and Git so tickets map straight to code. Triage fell from **25 to 10 minutes** and sprint throughput rose **30%**.
+- Used **Playwright** for UI testing and wrote integration tests across TradeSync, statements of account, reconciliation and payout workflows.
 
-**Stackby.com** · Software Engineer, Frontend · `May 2021 — Dec 2021` · Gujarat, India
-- Built and extended **8+ platform modules** in React, Redux and TypeScript:
-  `Dashboard` `Grid View` `Kanban Board` `Calendar View` `Authentication` `Search & Filters` `Notifications` `User Management`
-- Cut page-load time by **25–30%** with reusable components, render optimisation, memoisation and lazy loading.
-- Published a **private npm library** of reusable UI components (forms, modals, data tables, filters, validation) adopted across the whole platform.
+**Stackby.com** · Frontend Developer · `May 2021 — Dec 2021` · India
+<sub>`React` `Redux` `TypeScript` `GraphQL` `Storybook` `Chart.js` `Jenkins`</sub>
+- Developed and extended **8+ core modules** of a no-code database platform:
+  `Dashboard` `Grid View` `Kanban` `Calendar` `Authentication` `Search` `Notifications` `User Management`
+- Engineered spreadsheet-style **Grid View** features: rich column types (linked records, lookups, formulas, attachments), keyboard-driven inline editing, view- and column-level permissions, and no-code connectors that map REST API and webhook data into columns.
+- Delivered the **Calendar View** end to end with REST and GraphQL, synced with Grid View records. Also built Kanban, Timeline and Gallery views and Chart.js reporting charts.
+- Cut page-load time by **25–30%** with memoisation, lazy loading, virtualised large tables and shared components.
+- Created a **Storybook library** of reusable UI components, from buttons to full views, published as private npm packages.
 
-**Narola Infotech Solutions** · Software Engineer · `Jun 2020 — May 2021` · Gujarat, India
-- **Traffic Simulator:** full-stack modules in Vue.js and Node.js, with REST APIs for simulation scenarios, vehicle movement, routes and signal timing.
-- **Booking Management System:** Python + Django + MySQL backend. Designed the schema and REST APIs for scheduling, including **time-slot conflict detection** across overlapping bookings.
-- **Payment gateway:** contributed React, TypeScript and TailwindCSS modules and CRUD APIs alongside senior developers.
+**Narola Solutions** · Software Engineer · `Jun 2020 — Jun 2021` · India
+<sub>`Java` `MySQL` `Vue.js` `Next.js` `Node.js` `React` `TypeScript` `MongoDB`</sub>
+- **Booking system:** wrote reservation-creation modules in Java, MySQL and Vue.js, serving **250+ bookings a month**.
+- **Traffic simulator:** full-stack modules in Next.js and Node.js, with REST APIs for scenarios, vehicles, routes and signal timing. Used Lighthouse to speed up page load.
+- **Payment gateway:** shipped React, TypeScript and Tailwind modules and MongoDB CRUD APIs alongside senior developers.
 
 **Education**
 - **Post Graduate Certificate, Web Development** · Conestoga College, Waterloo, ON · `2022 — 2023` · GPA 3.5 / 4.0
 - **B.E. Computer Science Engineering** · Gujarat Technological University (Parul University) · `2014 — 2018` · GPA 3.4 / 4.0
+- **AWS Certified AI Practitioner (AIF-C01)** · Amazon Web Services · `2026`
 
 </details>
 
@@ -93,48 +100,51 @@ $ git log --graph --oneline career
 #### `i.` &nbsp;Enterprise B2B payment platform
 <sub><b>LBMX</b> · Angular · C#/.NET · SQL Server</sub>
 
-> **problem** &nbsp;Suppliers and buyers reconciling invoices across nine payment paths, each with its own rules.<br>
-> **move** &nbsp;&nbsp;&nbsp;&nbsp;End-to-end features across all nine workflows and the invoice, supplier and banking modules, from frontend state and validation through to .NET service logic.<br>
-> **result** &nbsp;&nbsp;Core payment operations **shipped and running in production**.
+> **problem** &nbsp;A marketplace of 10,000+ suppliers moving $70M+ a month, with finance teams calculating billing, rebates and payouts by hand.<br>
+> **move** &nbsp;&nbsp;&nbsp;&nbsp;.NET services and Angular dashboards for billing, rebates, settlements and payouts, with payment APIs made safe to retry and SQL Server queries tuned.<br>
+> **result** &nbsp;&nbsp;**No payment processed twice**, and bulk rebate imports down from **1.5 hours to 20 minutes**.
 
 </td></tr>
 <tr><td>
 
-#### `ii.` &nbsp;AI-assisted bulk document processing
+#### `ii.` &nbsp;AI invoice extraction
 <sub><b>LBMX</b> · Gemini API · TradeSync</sub>
 
-> **problem** &nbsp;Users opening documents one at a time to pull out the same handful of fields.<br>
-> **move** &nbsp;&nbsp;&nbsp;&nbsp;Integrated Gemini so a user can upload a batch and run a custom prompt across the whole set.<br>
-> **result** &nbsp;&nbsp;**1,000+ documents** analysed in one pass instead of one by one.
+> **problem** &nbsp;People keying invoice data into the payments platform by hand, one invoice at a time.<br>
+> **move** &nbsp;&nbsp;&nbsp;&nbsp;Integrated Gemini into TradeSync to extract invoice data automatically, and updated the SQL logic that sets payment dates.<br>
+> **result** &nbsp;&nbsp;**10,000 invoices a month** processed, manual data entry down **74%**.
 
 </td></tr>
 <tr><td>
 
 #### `iii.` &nbsp;Zorro Copilot &nbsp;<img alt="in development" src="https://img.shields.io/badge/in_development-7ba5d0?style=flat-square">
-<sub><b>personal project</b> · Python · FastAPI · PydanticAI · React · pgvector · OpenAI</sub>
+<sub><b>personal project</b> · Python · FastAPI · React · Supabase · pgvector · OpenAI</sub>
 
-> **problem** &nbsp;Analysts digging through 10-Ks and 10-Qs by hand to answer questions they need a citable source for.<br>
-> **move** &nbsp;&nbsp;&nbsp;&nbsp;An internal AI chatbot with a FastAPI backend and a Vite + React + TypeScript frontend. Ask in plain English, get **sourced, citable answers** back.<br>
-> **result** &nbsp;&nbsp;Running against a real document corpus right now.
+> **problem** &nbsp;Analysts digging through 10-K filings by hand to answer questions they need a citable source for.<br>
+> **move** &nbsp;&nbsp;&nbsp;&nbsp;A RAG assistant with ingestion, embeddings and **hybrid retrieval**: pgvector semantic search plus Postgres full-text, fused with reciprocal rank fusion.<br>
+> **result** &nbsp;&nbsp;Ask in plain English across **25 SEC 10-K filings** (5 companies, 5 years) and get **cited answers** back.
 
 </td></tr>
 </table>
 
 <details>
-<summary><b>also built</b> · five more from the archive</summary>
+<summary><b>also built</b> · six more from the archive</summary>
 <br>
 
-**Stackby component library** &nbsp;<sub>`React` `Redux` `TypeScript` `npm`</sub><br>
-Eight product modules were each re-implementing the same forms, modals, tables and filters. I extracted the shared patterns into a versioned private npm library with consistent validation and state contracts, then moved Calendar View onto Grid View's data flow so the two stopped drifting apart. The result was one UI vocabulary across the product and **25–30% faster page loads**.
+**Stackby component library** &nbsp;<sub>`React` `Redux` `TypeScript` `Storybook` `npm`</sub><br>
+Eight product modules were each re-implementing the same forms, modals, tables and filters. I built a Storybook library of reusable components, from buttons to full views, and published it as private npm packages, then moved Calendar View onto Grid View's data flow so the two stopped drifting apart. The result was one UI vocabulary across the product and **25–30% faster page loads**.
 
-**Traffic simulator** &nbsp;<sub>`Vue.js` `Node.js` `Vuetify`</sub><br>
-A full-stack simulation of vehicle movement, routing and signal timing. I designed the REST APIs for scenarios and live simulation state, and built the parameter-input, traffic-flow monitoring and chart-analytics interfaces on top. I chose Vuetify over Bootstrap and tuned against Lighthouse profiles, so the UI stays responsive while the simulation runs.
+**Traffic simulator** &nbsp;<sub>`Next.js` `Node.js` `REST`</sub><br>
+A full-stack simulation of vehicle movement, routing and signal timing. I designed the REST APIs for scenarios, vehicles, routes and signal timing, built the modules on top, and used Lighthouse profiling to keep page loads fast.
 
 **Job Board Platform** &nbsp;<sub>`Java` `SQL` `AWS Amplify`</sub><br>
 A hiring marketplace that puts job listings next to company reviews and salary data, so candidates can judge an offer before they apply. The relational schema connects companies, roles, reviews and compensation, with Java services behind it and AWS Amplify for hosting.
 
 **FoodX** &nbsp;<sub>`React` `Redux` `MySQL` `AWS`</sub><br>
 A recipe platform where users build and customise their own recipes, starting from star-rated recipes and chefs. Ratings, chef profiles and user-curated recipes are modelled in MySQL, and a React + Redux client handles the customisation flow. Deployed on AWS.
+
+**Stenoclever** &nbsp;<sub>`JavaScript` `Node.js` `Google Speech API`</sub><br>
+A smart stenographer web app, built with a team in 2018. It turns meeting speech into text and organises it into cases and reports. I worked on full-stack features across the Node.js backend and the browser client.
 
 **PayFX** &nbsp;<sub>`React` `Redux` `Python` `Flask`</sub><br>
 A market-research platform for crypto and equities. Each asset gets a detailed view of its data and analysis to help users decide what to buy. A Python/Flask service handles market data, and a React + Redux dashboard presents it.
@@ -176,6 +186,8 @@ A market-research platform for crypto and equities. Each asset gets a detailed v
 <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-0e141d?style=flat-square&logo=vuedotjs&logoColor=c2d6ea">
 <img alt="Next.js" src="https://img.shields.io/badge/Next.js-0e141d?style=flat-square&logo=nextdotjs&logoColor=c2d6ea">
 <img alt="Redux" src="https://img.shields.io/badge/Redux-0e141d?style=flat-square&logo=redux&logoColor=c2d6ea">
+<img alt="NgRx" src="https://img.shields.io/badge/NgRx-0e141d?style=flat-square&logo=ngrx&logoColor=c2d6ea">
+<img alt="Storybook" src="https://img.shields.io/badge/Storybook-0e141d?style=flat-square&logo=storybook&logoColor=c2d6ea">
 <img alt="Vuex" src="https://img.shields.io/badge/Vuex-0e141d?style=flat-square&logo=vuedotjs&logoColor=c2d6ea">
 <img alt="HTML5" src="https://img.shields.io/badge/HTML5-0e141d?style=flat-square&logo=html5&logoColor=c2d6ea">
 <img alt="SCSS" src="https://img.shields.io/badge/SCSS-0e141d?style=flat-square&logo=sass&logoColor=c2d6ea">
@@ -197,6 +209,7 @@ A market-research platform for crypto and equities. Each asset gets a detailed v
 <img alt="Node.js" src="https://img.shields.io/badge/Node.js-0e141d?style=flat-square&logo=nodedotjs&logoColor=c2d6ea">
 <img alt="Express" src="https://img.shields.io/badge/Express-0e141d?style=flat-square&logo=express&logoColor=c2d6ea">
 <img alt="Java" src="https://img.shields.io/badge/Java-0e141d?style=flat-square">
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-0e141d?style=flat-square&logo=springboot&logoColor=c2d6ea">
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0e141d?style=flat-square&logo=cplusplus&logoColor=c2d6ea">
 <img alt="C" src="https://img.shields.io/badge/C-0e141d?style=flat-square&logo=c&logoColor=c2d6ea">
 <img alt="REST" src="https://img.shields.io/badge/REST-0e141d?style=flat-square">
@@ -214,6 +227,7 @@ A market-research platform for crypto and equities. Each asset gets a detailed v
 <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-0e141d?style=flat-square&logo=mongodb&logoColor=c2d6ea">
 <img alt="Redis" src="https://img.shields.io/badge/Redis-0e141d?style=flat-square&logo=redis&logoColor=c2d6ea">
 <img alt="Firebase" src="https://img.shields.io/badge/Firebase-0e141d?style=flat-square&logo=firebase&logoColor=c2d6ea">
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-0e141d?style=flat-square&logo=supabase&logoColor=c2d6ea">
 </td>
 </tr>
 <tr>
@@ -230,12 +244,14 @@ A market-research platform for crypto and equities. Each asset gets a detailed v
 <img alt="Agent memory" src="https://img.shields.io/badge/Agent%20memory-0e141d?style=flat-square">
 <img alt="Prompt engineering" src="https://img.shields.io/badge/Prompt%20engineering-0e141d?style=flat-square">
 <img alt="Evals" src="https://img.shields.io/badge/Evals-0e141d?style=flat-square">
+<img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-0e141d?style=flat-square&logo=claude&logoColor=c2d6ea">
 </td>
 </tr>
 <tr>
 <td valign="top" width="150"><b>cloud & infra</b><br><sub>where it runs</sub></td>
 <td>
 <img alt="Docker" src="https://img.shields.io/badge/Docker-0e141d?style=flat-square&logo=docker&logoColor=c2d6ea">
+<img alt="AWS" src="https://img.shields.io/badge/AWS-0e141d?style=flat-square">
 <img alt="AWS Amplify" src="https://img.shields.io/badge/AWS%20Amplify-0e141d?style=flat-square">
 <img alt="GCP" src="https://img.shields.io/badge/GCP-0e141d?style=flat-square&logo=googlecloud&logoColor=c2d6ea">
 <img alt="DigitalOcean" src="https://img.shields.io/badge/DigitalOcean-0e141d?style=flat-square&logo=digitalocean&logoColor=c2d6ea">
@@ -243,6 +259,10 @@ A market-research platform for crypto and equities. Each asset gets a detailed v
 <img alt="Railway" src="https://img.shields.io/badge/Railway-0e141d?style=flat-square&logo=railway&logoColor=c2d6ea">
 <img alt="Linux" src="https://img.shields.io/badge/Linux-0e141d?style=flat-square&logo=linux&logoColor=c2d6ea">
 <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-0e141d?style=flat-square&logo=githubactions&logoColor=c2d6ea">
+<img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-0e141d?style=flat-square&logo=jenkins&logoColor=c2d6ea">
+<img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-0e141d?style=flat-square&logo=prometheus&logoColor=c2d6ea">
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-0e141d?style=flat-square">
+<img alt="Jest" src="https://img.shields.io/badge/Jest-0e141d?style=flat-square&logo=jest&logoColor=c2d6ea">
 </td>
 </tr>
 <tr>
@@ -271,7 +291,7 @@ A market-research platform for crypto and equities. Each asset gets a detailed v
 | **connect** | [linkedin.com/in/satamihir](https://www.linkedin.com/in/satamihir/) | the full résumé, always current |
 |---|---|---|
 | **see it properly** | [satamihir.github.io](https://satamihir.github.io) | the whole thing, seen through sunglasses |
-| **based in** | Kitchener, Ontario | open to intermediate & senior full-stack roles, on-site or remote |
+| **based in** | Kitchener, Ontario | open to relocation · intermediate & senior full-stack roles, on-site or remote |
 
 <br>
 
