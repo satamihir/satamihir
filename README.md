@@ -12,7 +12,7 @@
 
 ```console
 $ whoami
-mihir sata · full-stack developer · kitchener, ontario · five years in
+mihir sata · full-stack developer · kitchener, ontario · four years in
 
 $ cat principles.txt
 ▸ full-stack, in both directions
@@ -26,7 +26,7 @@ $ cat principles.txt
 ---
 
 ### `01 / trajectory`
-<sub>where the five years went</sub>
+<sub>where the four years went</sub>
 
 <pre>
 $ git log --graph --oneline career
